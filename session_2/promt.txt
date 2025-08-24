@@ -1,0 +1,49 @@
+Write a Python script named `file_organizer.py` that organizes files in a given folder into subfolders based on file extension (e.g., images → jpg/png, documents → pdf/docx, etc.). Use `os`, `shutil`, and `argparse`. Include a CLI prompt: `python file_organizer.py --path "C:\Users\Me\Downloads"`.
+
+Write a Python script `bulk_renamer.py` that renames all files in a folder based on a given prefix and numbering (e.g., photo_1.jpg, photo_2.jpg). Use `os`, `argparse`, and `pathlib`. Add CLI prompt: `python bulk_renamer.py --path ./images --prefix photo`.
+
+Write a Python script `bulk_renamer.py` that renames all files in a folder based on a given prefix and numbering (e.g., photo_1.jpg, photo_2.jpg). Use `os`, `argparse`, and `pathlib`. Add CLI prompt: `python bulk_renamer.py --path ./images --prefix photo`.
+
+Write a Python script `pdf_tool.py` that merges multiple PDFs into one OR splits a PDF into separate pages. Use `PyPDF2` and `argparse`. Support commands:  
+- Merge: `python pdf_tool.py --merge file1.pdf file2.pdf --output merged.pdf`  
+- Split: `python pdf_tool.py --split file.pdf --output ./pages`.
+
+
+Write a Python script `screenshot_taker.py` that takes a screenshot and saves it with a timestamped filename. Use `pyautogui` and `argparse`. CLI example: `python screenshot_taker.py --output ./screenshots`.
+
+
+Write a Python script `email_automation.py` that sends an email with subject, body, and optional attachments using `smtplib` and `email.mime`. Use argparse for CLI:  
+
+`python email_automation.py --to someone@example.com --subject "Test" --body "Hello" --attach file.pdf`.
+
+Write a Python script `excel_report.py` that generates an Excel report with random sales data (columns: Date, Product, Sales) using `openpyxl` and saves it. CLI example: `python excel_report.py --output sales.xlsx`.
+
+Write a Python script `excel_report.py` that generates an Excel report with random sales data (columns: Date, Product, Sales) using `openpyxl` and saves it. CLI example: `python excel_report.py --output sales.xlsx`.
+
+Write a Python script `invoice_generator.py` that creates a simple PDF invoice with customer details, items, and total price. Use `reportlab`. CLI:  
+
+`python invoice_generator.py --customer "John Doe" --items "Book:10,Pen:5" --output invoice.pdf`.
+
+Write a Python script `invoice_generator.py` that creates a simple PDF invoice with customer details, items, and total price. Use `reportlab`. CLI:  
+
+`python invoice_generator.py --customer "John Doe" --items "Book:10,Pen:5" --output invoice.pdf`.
+
+Write a Python script `youtube_downloader.py` that downloads a YouTube video or audio. Use `yt-dlp` (not pytube for reliability). CLI examples:  
+- Video: `python youtube_downloader.py --url "https://youtube.com/watch?v=xyz"`  
+- Audio: `python youtube_downloader.py --url "https://youtube.com/watch?v=xyz" --audio`.  
+Use `argparse` and `subprocess`.
+
+
+industrial automation
+
+rpa(software automation) -- uipath or blueprism
+
+it/cloud automation 
+
+bpa(businees process automation)
+
+personal automation
+
+
+1)create a application for ecommerce have a product listing,product detail and payment process
+2)create ocr automation converts into text

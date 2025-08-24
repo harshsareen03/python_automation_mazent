@@ -1,0 +1,6 @@
+{
+    "photos":["jpg","jpeg","png","gif"],
+    "workDocs":["doc","docx","pdf","txt"],
+    "AudioFiles":["mp3","wav","flac"],
+    "Archives":["zip","rar","tar"],
+}
